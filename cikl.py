@@ -1,4 +1,3 @@
-
 count = 3
 while count > 0:
     password = input("Введите пароль: ")
@@ -11,5 +10,3 @@ while count > 0:
         print(f"Осталось попыток: {count}")
 else:
     print("Аккаунт заблокирован.")
-
-
